@@ -2,7 +2,7 @@
 
 Anthropic 于 2026 年 12 月 21 日发布 Claude Opus 5.6 和 Claude Sonnet 5.6，API 模型 ID 分别是 `claude-opus-5-6` 和 `claude-sonnet-5-6`。两款都是同价换代：Opus 5.6 输入 $4 / 输出 $20，Sonnet 5.6 输入 $2 / 输出 $10，和 5.5 一样。
 
-官方 `api.anthropic.com` 在国内连不上，这个仓库讲怎么通过 Token173（https://token173.net）的国内入口调这两个模型，Anthropic 原生协议和 OpenAI 兼容协议两条路都能走。
+官方 `api.anthropic.com` 在国内连不上，这个仓库讲怎么通过 Token173（<https://token173.net>）的国内入口调这两个模型，Anthropic 原生协议和 OpenAI 兼容协议两条路都能走。
 
 ## 模型清单
 
@@ -125,8 +125,8 @@ Base URL 末尾**不要加 `/v1`**，加了会 404。改完重启终端，进 Cl
 
 ## 相关
 
-- 平台官网：https://token173.net
-- 接入文档全集：https://docs.token173.net
+- 平台官网：<https://token173.net>
+- 接入文档全集：<https://docs.token173.net>
 - Claude 全系接入：[claude-api](https://github.com/Token173/claude-api)
 - 前沿任务线 Fable 5.2：[claude-fable-5.2](https://github.com/Token173/claude-fable-5.2)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
