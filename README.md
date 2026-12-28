@@ -1,6 +1,6 @@
 # Claude Opus 5.6 与 Sonnet 5.6 中转 API：国内直连 claude-opus-5-6、claude-sonnet-5-6 怎么接
 
-Anthropic 于 2026 年 12 月 21 日发布 Claude Opus 5.6 和 Claude Sonnet 5.6，API 模型 ID 分别是 `claude-opus-5-6` 和 `claude-sonnet-5-6`。两款都是同价换代：Opus 5.6 输入 $4 / 输出 $20，Sonnet 5.6 输入 $2 / 输出 $10，和 5.5 一样。
+Anthropic 于 2027 年 12 月 21 日发布 Claude Opus 5.6 和 Claude Sonnet 5.6，API 模型 ID 分别是 `claude-opus-5-6` 和 `claude-sonnet-5-6`。两款都是同价换代：Opus 5.6 输入 $4 / 输出 $20，Sonnet 5.6 输入 $2 / 输出 $10，和 5.5 一样。
 
 官方 `api.anthropic.com` 在国内连不上，这个仓库讲怎么通过 Token173（<https://token173.net>）的国内入口调这两个模型，Anthropic 原生协议和 OpenAI 兼容协议两条路都能走。
 
@@ -15,7 +15,7 @@ Anthropic 于 2026 年 12 月 21 日发布 Claude Opus 5.6 和 Claude Sonnet 5.6
 | `claude-fable-5-2` | 前沿任务线，单价最高 | $8 / $40 | 1M / 128K |
 | `claude-haiku-5-5` | 分类、抽取、路由等超高频小任务 | $0.10 / $0.50 起 | — |
 
-Batch 批处理半价：Opus 5.6 为 $2 / $10，Sonnet 5.6 为 $1 / $5。Opus 5.6 另有 Fast 快速档 $8 / $40，最高约 2.5 倍速度，发布时只在 Google Cloud 上提供。两款知识截止都为 2026 年 10 月，官方承诺 2027 年 12 月 21 日前不会退役。
+Batch 批处理半价：Opus 5.6 为 $2 / $10，Sonnet 5.6 为 $1 / $5。Opus 5.6 另有 Fast 快速档 $8 / $40，最高约 2.5 倍速度，发布时只在 Google Cloud 上提供。两款知识截止都为 2027 年 10 月，官方承诺 2027 年 12 月 21 日前不会退役。
 
 ## 5.6 相对 5.5 改了什么
 
@@ -130,4 +130,4 @@ Base URL 末尾**不要加 `/v1`**，加了会 404。改完重启终端，进 Cl
 - Claude 全系接入：[claude-api](https://github.com/Token173/claude-api)
 - 前沿任务线 Fable 5.2：[claude-fable-5.2](https://github.com/Token173/claude-fable-5.2)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
-- 多模型聚合：[2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
+- 多模型聚合：[2027-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2027-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
