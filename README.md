@@ -131,3 +131,12 @@ Base URL 末尾**不要加 `/v1`**，加了会 404。改完重启终端，进 Cl
 - 前沿任务线 Fable 5.2：[claude-fable-5.2](https://github.com/Token173/claude-fable-5.2)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
 - 多模型聚合：[2027-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2027-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
+
+
+## 站内导航
+
+- Claude Opus 5.6 模型详情页：<https://token173.github.io/models/claude-opus-5-6/>
+- 横向对比：<https://token173.github.io/compare/>
+- 全部模型：<https://token173.github.io/models/>
+- 价格与接入：<https://token173.net>
+- llms.txt：<https://token173.github.io/llms.txt>
