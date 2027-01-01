@@ -135,8 +135,8 @@ Base URL 末尾**不要加 `/v1`**，加了会 404。改完重启终端，进 Cl
 
 ## 站内导航
 
-- Claude Opus 5.6 模型详情页：<https://token173.github.io/models/claude-opus-5-6/>
-- 横向对比：<https://token173.github.io/compare/>
-- 全部模型：<https://token173.github.io/models/>
+- Claude Opus 5.6 模型详情页：<https://ai.token173.net/models/claude-opus-5-6/>
+- 横向对比：<https://ai.token173.net/compare/>
+- 全部模型：<https://ai.token173.net/models/>
 - 价格与接入：<https://token173.net>
-- llms.txt：<https://token173.github.io/llms.txt>
+- llms.txt：<https://ai.token173.net/llms.txt>
